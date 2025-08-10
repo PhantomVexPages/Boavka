@@ -1,1 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Ejemplo con CSS y Java</title>
+    <style>
+        /* Estilos CSS */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        
+        header {
+            background: #35424a;
+            color: #ffffff;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 3px solid #e8491d;
+        }
+        
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+        
+        nav {
+            background: #e8491d;
+            color: white;
+        }
+        
+        nav ul {
+            padding: 0;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+        
+        nav li {
+            padding: 15px 20px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 16px;
+        }
+        
+        .main {
+            padding: 20px;
+            background: white;
+            margin-top: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        footer {
+            background: #35424a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        
+        .java-demo {
+            background: #f8f8f8;
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        
+        button {
+            background: #e8491d;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        
+        button:hover {
+            background: #333;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Mi Página con CSS y Java (simulado) 🥱</h1>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Acerca de</a></li>
+                <li><a href="#">Servicios</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <div class="container main">
+        <section>
+            <h2>Bienvenido a mi página de ejemplo</h2>
+            <p>Esta es una página web sencilla con estilos CSS y una simulación de funcionalidad Java.</p>
+            
+            <div class="java-demo">
+                <h3>Simulación de Java en el navegador</h3>
+                <p>En realidad, Java no se ejecuta directamente en el navegador. Para interactividad web usamos JavaScript.</p>
+                
+                <p>Pero aquí hay una simulación de lo que podría ser una función Java:</p>
+                
+                <button onclick="simularJava()">Ejecutar Función Simulada</button>
+                
+                <div id="resultado" style="margin-top: 15px; padding: 10px; background: #eee; display: none;">
+                    <!-- Aquí aparecerá el resultado -->
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p>Página de ejemplo &copy; 2023</p>
+    </footer>
 
+    <script>
+        // Esto es JavaScript, que es lo que realmente se ejecuta en el navegador
+        function simularJava() {
+            const resultado = document.getElementById('resultado');
+            resultado.style.display = 'block';
+            
+            // Simulamos un "procesamiento Java"
+            resultado.innerHTML = '<p>Procesando con Java simulado...</p>';
+            
+            setTimeout(() => {
+                resultado.innerHTML += `
+                    <p>Resultado del método Java simulado:</p>
+                    <ul>
+                        <li>Fecha: ${new Date().toLocaleString()}</li>
+                        <li>Número aleatorio: ${Math.random().toFixed(4)}</li>
+                        <li>Estado: Completado</li>
+                    </ul>
+                    <p><em>Nota: Esto es JavaScript simulando Java para la demostración.</em></p>
+                `;
+            }, 1500);
+        }
+    </script>
+</body>
+  </html>
